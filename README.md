@@ -1,5 +1,3 @@
-I can see the issue - you have a README.md file that contains both the default Vite template text AND your Valentine app documentation. They're merged together. Here's a clean, properly formatted README.md file:
-
 ```markdown
 # ❤️ Valentine's Day App - Interactive Valentine Proposal
 
@@ -161,19 +159,3 @@ Made with 💝 for Valentine's Day 2025
 ## 🤝 Contributing
 
 Feel free to submit issues and enhancement requests!
-
----
-
-*This project was bootstrapped with [Vite](https://vitejs.dev/) + [React](https://reactjs.org/) + [TypeScript](https://www.typescriptlang.org/)*
-```
-
-This README.md file:
-1. Has a clear structure with proper headings
-2. Removes the duplicate/merged content from the default Vite template
-3. Uses emojis for better visual appeal
-4. Includes all necessary information to run the app
-5. Has a clean project structure section
-6. Includes troubleshooting tips
-7. Is properly formatted with clear code blocks
-
-Save this as `README.md` in your project root directory. This will give users a clear guide on how to run your Valentine app.
